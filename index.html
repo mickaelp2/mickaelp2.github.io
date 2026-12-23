@@ -3,97 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Para Dianita❤️</title>
+    <title>Para Dianita ❤️</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Corazones flotantes de fondo -->
+    <!-- Fondo Aurora animado -->
+    <div class="aurora-bg">
+        <div class="aurora-blob blob-1"></div>
+        <div class="aurora-blob blob-2"></div>
+        <div class="aurora-blob blob-3"></div>
+    </div>
+ 
+    <!-- Corazones flotantes -->
     <div class="floating-hearts" id="floatingHearts"></div>
-
+ 
     <!-- Pantalla de bienvenida -->
     <div class="welcome-screen" id="welcomeScreen">
-        <div class="welcome-content">
+        <div class="welcome-glass">
             <div class="welcome-flowers">
                 <span class="flower-emoji">🌹</span>
                 <span class="flower-emoji">💐</span>
                 <span class="flower-emoji">🌺</span>
             </div>
-            <h1>❤️ Para la Niña De Mis Ojos ❤️</h1>
-            <p>Un regalo con mucho amor para la persona que mas quiero en este mundo</p>
-            <p class="valentine-special">✨ Especial San Valentín 2025 ✨</p>
+            <span class="eyebrow">un regalo hecho con amor</span>
+            <h1>Para la Niña<br>de Mis Ojos</h1>
+            <p class="valentine-special">🎄 Edición de Navidad 🎄</p>
+ 
+            <div class="welcome-video-container">
+                <div class="welcome-video-frame">
+                    <video class="welcome-video" autoplay loop muted playsinline>
+                        <source src="public/VID/Love.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+ 
             <button class="welcome-btn" id="startBtn">
                 <i class="fas fa-heart"></i>
                 <span>Comenzar</span>
             </button>
-            <div class="welcome-character">
-                <div class="cute-bear">
-                    <div class="bear-body">🐻</div>
-                    <div class="bear-flowers">💐</div>
-                </div>
-            </div>
         </div>
     </div>
+ 
     <!-- Header -->
     <header>
-        <nav>
-            <a href="public/icon/hablar.png" class="logo">❤️ MI PRINCESA PRECIOSA ❤️</a>
-            <div class="nav-controls">
-                <button class="theme-toggle" id="themeToggle" title="Cambiar tema">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
+        <nav class="glass-nav">
+            <a href="#" class="logo">Mi Princesa Preciosa</a>
+            <button class="theme-toggle" id="themeToggle" title="Cambiar tema">
+                <i class="fas fa-moon"></i>
+            </button>
         </nav>
     </header>
-    <!-- Hero Banner -->
+ 
+    <!-- Hero -->
     <section class="hero-banner">
         <div class="hero-content">
-            <h1><i class="fa-solid fa-heart"></i> Una Pequeña galeria de la persona mas linda preciosa hermosa divina que mas amo en el universo</h1>
-            <p class="hero-subtitle">Cada imagen es un pequeño recuerdo de lo mucho que te amo y te adoro mi princesa</p>
-            
-            <!-- Navegación a secciones -->
-            <div class="hero-nav">
+            <span class="eyebrow reveal">nuestra historia</span>
+            <h1 class="hero-title reveal">Una galería de todo lo que <em>eres para mí</em></h1>
+            <p class="hero-subtitle reveal">Cada imagen es un pequeño recuerdo de lo mucho que te amo y te adoro, mi princesa</p>
+ 
+            <div class="hero-nav reveal">
+                <a href="#navidad" class="hero-link"><i class="fas fa-gift"></i> Navidad</a>
+                <a href="#gallery" class="hero-link" data-album="nuestras hijas"><i class="fas fa-heart"></i> Nuestras hijas</a>
+                <a href="#memorama" class="hero-link"><i class="fas fa-clone"></i> Memorama</a>
+                <a href="#timeline" class="hero-link"><i class="fas fa-route"></i> Nuestra Historia</a>
                 <a href="#valentine" class="hero-link valentine-link"><i class="fas fa-heart-circle-bolt"></i> San Valentín</a>
                 <a href="#gallery" class="hero-link"><i class="fas fa-images"></i> Galería</a>
                 <a href="#counter" class="hero-link"><i class="fas fa-clock"></i> Nuestro Tiempo</a>
                 <a href="#reasons" class="hero-link"><i class="fas fa-heart"></i> Por Qué Te Amo</a>
-                <a href="#letters" class="hero-link"><i class="fas fa-envelope"></i> Cartas de Amor</a>
+                <a href="#letters" class="hero-link"><i class="fas fa-envelope"></i> Cartas</a>
                 <a href="#quiz" class="hero-link"><i class="fas fa-gamepad"></i> Juego</a>
             </div>
         </div>
+        <div class="scroll-hint reveal"><i class="fas fa-chevron-down"></i></div>
     </section>
+ 
+    <section id="navidad">
+        <div class="section-container">
+            <h2 class="section-title">Tus regalos de Navidad 🎁</h2>
+            <p class="section-subtitle">Toca cada caja. Son vales que puedes cobrar cuando quieras.</p>
+            <div class="regalos" id="regalos"></div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline-section" id="timeline">
+        <div class="section-container">
+            <span class="eyebrow reveal">línea de tiempo</span>
+            <h2 class="section-title reveal">Nuestra Historia</h2>
+            <p class="section-subtitle reveal">Cada capítulo de nosotros, uno a la vez</p>
+ 
+            <div class="timeline-track" id="timelineTrack">
+                <!-- Se genera dinámicamente con JS -->
+            </div>
+        </div>
+    </section>
+ 
     <!-- Sección Especial San Valentín -->
     <section class="valentine-section" id="valentine">
         <div class="section-container">
-            <!-- Decoración superior -->
-            <div class="valentine-decoration top">
+            <div class="valentine-decoration top reveal">
                 <span class="deco-item">🌹</span>
                 <span class="deco-item">💕</span>
                 <span class="deco-item">🌺</span>
                 <span class="deco-item">💐</span>
                 <span class="deco-item">🌹</span>
             </div>
-
-            <h2 class="section-title valentine-title">💝 Nuestro Primer San Valentín Juntos 💝</h2>
-            <p class="section-subtitle">14 de Febrero de 2025 - Un día especial para celebrar nuestro amor</p>
-            
-            <div class="valentine-content"> 
-                <!-- Mensaje especial -->
-                <div class="valentine-message">
-                    <div class="message-card">
-                        <h3>💌 Para Mi Amor en Este Día Especial</h3>
-                        <p>Este es nuestro primer San Valentín juntos, y quiero que sea inolvidable. Cada momento a tu lado es un regalo, pero hoy quiero celebrar de manera especial el amor tan hermoso que compartimos.</p>
-                        <p>Eres mi persona favorita, mi mejor amiga, mi confidente, y el amor de mi vida. Gracias por existir y por elegirme cada día.</p>
-                        <p class="message-signature">Con todo mi amor, hoy y siempre Mickael ❤️</p>
-                        
-                        <!-- Personaje pequeño en el mensaje -->
-                        <div class="message-cupid">
-                            <span class="cupid">😇💘</span>
+ 
+            <span class="eyebrow reveal">14 de febrero</span>
+            <h2 class="section-title valentine-title reveal">Nuestro Primer San Valentín Juntos</h2>
+            <p class="section-subtitle reveal">Un día especial para celebrar nuestro amor</p>
+ 
+            <div class="valentine-content">
+                <div class="valentine-video-container reveal">
+                    <div class="video-frame">
+                        <video id="valentineVideo" class="valentine-video" autoplay loop muted playsinline controls>
+                            <source src="public/VID/Love.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-hearts">
+                            <span class="video-heart">💕</span>
+                            <span class="video-heart">❤️</span>
+                            <span class="video-heart">💖</span>
+                            <span class="video-heart">💗</span>
+                        </div>
+                        <div class="video-caption">
+                            <p>✨ Nuestros Momentos Especiales ✨</p>
                         </div>
                     </div>
                 </div>
-            <!-- Decoración inferior con personajes -->
-            <div class="valentine-decoration bottom">
+ 
+                <div class="valentine-message reveal">
+                    <div class="glass-card message-card">
+                        <h3>💌 Para Mi Amor en Este Día Especial</h3>
+                        <p>Este es nuestro primer San Valentín juntos, y quiero que sea inolvidable. Cada momento a tu lado es un regalo, pero hoy quiero celebrar de manera especial el amor tan hermoso que compartimos.</p>
+                        <p>Eres mi persona favorita, mi mejor amiga, mi confidente, y el amor de mi vida. Gracias por existir y por elegirme cada día.</p>
+                        <p class="message-signature">Con todo mi amor, hoy y siempre — Mickael ❤️</p>
+                        <div class="message-cupid"><span class="cupid">😇💘</span></div>
+                    </div>
+                </div>
+ 
+                <div class="valentine-promises">
+                    <h3 class="reveal">Mis Promesas Para Ti</h3>
+                    <div class="promises-grid">
+                        <div class="glass-card promise-card reveal">
+                            <div class="promise-icon">🌹</div>
+                            <p>Llenarte de amor cada día del año</p>
+                        </div>
+                        <div class="glass-card promise-card reveal">
+                            <div class="promise-icon">😊</div>
+                            <p>Hacerte sonreír incluso en los días difíciles</p>
+                        </div>
+                        <div class="glass-card promise-card reveal">
+                            <div class="promise-icon">🤗</div>
+                            <p>Estar siempre que me necesites</p>
+                        </div>
+                        <div class="glass-card promise-card reveal">
+                            <div class="promise-icon">💖</div>
+                            <p>Amarte más con cada día que pasa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="valentine-decoration bottom reveal">
                 <div class="deco-characters">
                     <span class="mini-character">🐰💐</span>
                     <span class="mini-character">🐻❤️</span>
@@ -103,74 +177,85 @@
             </div>
         </div>
     </section>
-
-    <!-- Contador de tiempo juntos -->
+ 
+    <!-- Contador -->
     <section class="counter-section" id="counter">
         <div class="section-container">
-            <h2 class="section-title">⏰ Nuestro Tiempo Juntos</h2>
-            <p class="section-subtitle">Cada segundo a tu lado es un regalo</p>
-            
+            <span class="eyebrow reveal">en tiempo real</span>
+            <h2 class="section-title reveal">Nuestro Tiempo Juntos</h2>
+            <p class="section-subtitle reveal">Cada segundo a tu lado es un regalo</p>
+ 
             <div class="counter-grid">
-                <div class="counter-box">
+                <div class="glass-card counter-box reveal">
                     <div class="counter-number" id="years">0</div>
                     <div class="counter-label">Años</div>
                 </div>
-                <div class="counter-box">
+                <div class="glass-card counter-box reveal">
                     <div class="counter-number" id="months">0</div>
                     <div class="counter-label">Meses</div>
                 </div>
-                <div class="counter-box">
+                <div class="glass-card counter-box reveal">
                     <div class="counter-number" id="days">0</div>
                     <div class="counter-label">Días</div>
                 </div>
-                <div class="counter-box">
+                <div class="glass-card counter-box reveal">
                     <div class="counter-number" id="hours">0</div>
                     <div class="counter-label">Horas</div>
                 </div>
             </div>
-            
-            <div class="anniversary-date">
+ 
+            <div class="anniversary-date reveal">
                 <p>💕 Desde el <span id="startDate"></span> 💕</p>
             </div>
         </div>
     </section>
-
-    <!-- Gallery Section -->
+ 
+    <!-- Galería -->
     <section class="gallery-section" id="gallery">
         <div class="section-container">
-            <h2 class="section-title">📸 Nuestros Momentos Especiales</h2>
-            <p class="section-subtitle">Cada foto cuenta nuestra historia de amor</p>
-            
+            <span class="eyebrow reveal">momentos capturados</span>
+            <h2 class="section-title reveal">Nuestros Momentos Especiales</h2>
+            <p class="section-subtitle reveal">Cada foto cuenta nuestra historia de amor</p>
+ 
+            <div class="gallery-toolbar reveal">
+                <div class="gallery-filters" id="galleryFilters">
+                    <!-- Botones de filtro generados por JS -->
+                </div>
+                <button class="slideshow-btn" id="slideshowBtn">
+                    <i class="fas fa-play"></i> Modo Presentación
+                </button>
+            </div>
+ 
             <div class="gallery-grid" id="galleryGrid">
                 <!-- Las imágenes se cargarán aquí dinámicamente -->
             </div>
         </div>
     </section>
-
-    <!-- Sección de Razones -->
+ 
+    <!-- Razones -->
     <section class="reasons-section" id="reasons">
         <div class="section-container">
-            <h2 class="section-title">💖 Razones Por Las Que Te Amo</h2>
-            <p class="section-subtitle">Infinitas razones para amarte cada día más</p>
-            
-            <div class="reasons-grid" id="reasonsGrid">
-                <!-- Las razones se cargarán dinámicamente -->
-            </div>
-            
-            <button class="show-more-btn" id="showMoreReasons">
+            <span class="eyebrow reveal">infinitas razones</span>
+            <h2 class="section-title reveal">Razones Por Las Que Te Amo</h2>
+            <p class="section-subtitle reveal">Infinitas razones para amarte cada día más</p>
+ 
+            <div class="reasons-grid" id="reasonsGrid"></div>
+ 
+            <button class="show-more-btn reveal" id="showMoreReasons">
                 <i class="fas fa-heart"></i> Ver Más Razones
             </button>
         </div>
     </section>
-
-    <!-- Cartas de Amor -->
+ 
+    <!-- Cartas -->
     <section class="letters-section" id="letters">
         <div class="section-container">
-            <h2 class="section-title">💌 Cartas de Amor Para Ti</h2>
-            <p class="section-subtitle">Mensajes escritos desde el corazón</p>
-            
+            <span class="eyebrow reveal">desde el corazón</span>
+            <h2 class="section-title reveal">Cartas de Amor Para Ti</h2>
+            <p class="section-subtitle reveal">Mensajes escritos desde el corazón</p>
+ 
             <div class="letters-grid">
-                <div class="letter-card" data-letter="1">
+                <div class="glass-card letter-card reveal" data-letter="1">
                     <div class="letter-front">
                         <i class="fas fa-envelope"></i>
                         <h3>Carta #1</h3>
@@ -178,8 +263,7 @@
                         <button class="open-letter-btn">Abrir Carta</button>
                     </div>
                 </div>
-                
-                <div class="letter-card" data-letter="2">
+                <div class="glass-card letter-card reveal" data-letter="2">
                     <div class="letter-front">
                         <i class="fas fa-envelope"></i>
                         <h3>Carta #2</h3>
@@ -187,8 +271,7 @@
                         <button class="open-letter-btn">Abrir Carta</button>
                     </div>
                 </div>
-                
-                <div class="letter-card" data-letter="3">
+                <div class="glass-card letter-card reveal" data-letter="3">
                     <div class="letter-front">
                         <i class="fas fa-envelope"></i>
                         <h3>Carta #3</h3>
@@ -199,15 +282,16 @@
             </div>
         </div>
     </section>
-
-    <!-- Quiz Section -->
+ 
+    <!-- Quiz -->
     <section class="quiz-section" id="quiz">
         <div class="section-container">
-            <h2 class="section-title">🎮 ¿Qué Tanto Me Conoces?</h2>
-            <p class="section-subtitle">Un juego divertido sobre nuestra relación</p>
-            
-            <div class="quiz-container" id="quizContainer">
-                <div class="quiz-start" id="quizStart">
+            <span class="eyebrow reveal">un juego para dos</span>
+            <h2 class="section-title reveal">¿Qué Tanto Me Conoces?</h2>
+            <p class="section-subtitle reveal">Un juego divertido sobre nuestra relación</p>
+ 
+            <div class="quiz-container reveal" id="quizContainer">
+                <div class="glass-card quiz-start" id="quizStart">
                     <div class="quiz-intro">
                         <i class="fas fa-heart-circle-check"></i>
                         <h3>¡Vamos a jugar!</h3>
@@ -215,19 +299,15 @@
                         <button class="quiz-btn" id="startQuizBtn">Comenzar Quiz</button>
                     </div>
                 </div>
-                
-                <div class="quiz-questions" id="quizQuestions" style="display: none;">
-                    <div class="quiz-progress">
-                        <div class="quiz-progress-bar" id="quizProgressBar"></div>
-                    </div>
-                    <div class="question-counter">
-                        Pregunta <span id="currentQuestion">1</span> de <span id="totalQuestions">10</span>
-                    </div>
+ 
+                <div class="glass-card quiz-questions" id="quizQuestions" style="display: none;">
+                    <div class="quiz-progress"><div class="quiz-progress-bar" id="quizProgressBar"></div></div>
+                    <div class="question-counter">Pregunta <span id="currentQuestion">1</span> de <span id="totalQuestions">10</span></div>
                     <div class="quiz-question" id="questionContainer"></div>
                     <div class="quiz-options" id="optionsContainer"></div>
                 </div>
-                
-                <div class="quiz-result" id="quizResult" style="display: none;">
+ 
+                <div class="glass-card quiz-result" id="quizResult" style="display: none;">
                     <div class="result-content">
                         <i class="fas fa-trophy"></i>
                         <h3 id="resultTitle"></h3>
@@ -239,52 +319,66 @@
             </div>
         </div>
     </section>
+ 
+    <section id="memorama">
+        <div class="section-container">
+            <h2 class="section-title">Memorama de nosotros</h2>
+            <p class="section-subtitle" id="memoEstado" aria-live="polite">Encuentra las parejas</p>
+            <div class="memo" id="memo"></div>
+            <button class="quiz-btn" id="memoReiniciar">Mezclar de nuevo</button>
+        </div>
+    </section>
 
-    <!-- Lightbox Modal -->
+    <!-- Lightbox -->
     <div class="lightbox" id="lightbox">
         <div class="lightbox-content">
-            <button class="lightbox-close" id="lightbox-close">
-                <i class="fas fa-times"></i>
-            </button>
-            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <button class="lightbox-nav lightbox-next" id="lightbox-next">
-                <i class="fas fa-chevron-right"></i>
-            </button>
+            <button class="lightbox-close" id="lightbox-close"><i class="fas fa-times"></i></button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
             <img src="" alt="Imagen ampliada" id="lightbox-img">
             <div class="lightbox-description" id="lightbox-description"></div>
             <div class="lightbox-counter" id="lightbox-counter">1 / 56</div>
         </div>
     </div>
-
+ 
+    <!-- Modo Presentación (Slideshow) -->
+    <div class="slideshow-overlay" id="slideshowOverlay">
+        <button class="slideshow-close" id="slideshowClose"><i class="fas fa-times"></i></button>
+        <img src="" alt="Presentación" id="slideshowImg" class="slideshow-media">
+        <video id="slideshowVideo" class="slideshow-media" autoplay muted loop playsinline style="display:none;"></video>
+        <div class="slideshow-controls">
+            <button id="slideshowPrev"><i class="fas fa-chevron-left"></i></button>
+            <button id="slideshowPlayPause"><i class="fas fa-pause"></i></button>
+            <button id="slideshowNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slideshow-progress"><div class="slideshow-progress-bar" id="slideshowProgressBar"></div></div>
+    </div>
+ 
     <!-- Modal de Cartas -->
     <div class="letter-modal" id="letterModal">
         <div class="letter-modal-content">
-            <button class="letter-modal-close" id="letterModalClose">
-                <i class="fas fa-times"></i>
-            </button>
+            <button class="letter-modal-close" id="letterModalClose"><i class="fas fa-times"></i></button>
             <div class="letter-body" id="letterBody"></div>
         </div>
     </div>
-
+ 
     <!-- Control de música -->
     <button class="music-control" id="musicControl" title="Reproducir/Pausar música">
         <i class="fas fa-music"></i>
     </button>
-
-    <!-- Sección final con personajes -->
+ 
+    <!-- Sección final -->
     <section class="final-characters">
         <div class="characters-container">
-            <div class="character-left animate-bounce">
+            <div class="character-left reveal">
                 <span class="char-emoji">🐻</span>
                 <span class="char-item">💐</span>
             </div>
-            <div class="final-message">
+            <div class="final-message reveal">
                 <h3>Gracias por ser parte de mi vida ❤️</h3>
                 <p>Este sitio fue hecho con todo mi amor para ti</p>
             </div>
-            <div class="character-right animate-bounce">
+            <div class="character-right reveal">
                 <span class="char-emoji">🐰</span>
                 <span class="char-item">🌹</span>
             </div>
@@ -297,23 +391,19 @@
             <span class="float-item">💝</span>
         </div>
     </section>
-
+ 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <p>&copy; 2025 Con todo mi amor y mi corazon ❤️</p>
-            <p style="margin-top: 1rem;">Para la persona más importante de mi corazon</p>
+            <p>&copy; 2026 Con todo mi amor y mi corazón ❤️</p>
+            <p style="margin-top: 0.5rem;">Para la persona más importante de mi corazón</p>
         </div>
     </footer>
-
-    <!-- Audio Element -->
+ 
     <audio id="backgroundMusic" loop>
         <source src="public/music/Love For You - LOVELI LORI.mp3" type="audio/mpeg">
     </audio>
-
+ 
     <script src="Script.js"></script>
 </body>
 </html>
-
-
-
